@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="medwrite-ai-agent-logo.png" alt="Childotrician Logo" width="220" />
+  <img src="medwrite-ai-agent-logo.png" width="220" />
 </p>
 
 #  MedWrite AI Agent
