@@ -1,4 +1,8 @@
-# 🩺 MedWrite AI Agent
+<p align="center">
+  <img src="medwrite-ai-agent-logo.png" alt="Childotrician Logo" width="220" />
+</p>
+
+#  MedWrite AI Agent
 
 **Live App:** [medwrite-ai-agent.lovable.app](https://lovable.app) · **Full Report:** [MedWrite AI Agent.pdf](./MedWrite%20AI%20Agent.pdf)
 
