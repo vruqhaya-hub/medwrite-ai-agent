@@ -1,4 +1,6 @@
-<img src="./medwrite-ai-agent-logo.jpg" alt="MedWrite AI Agent Logo" width="120" />
+<p align="center">
+  <img src="./medwrite-ai-agent-logo.jpg" alt="MedWrite AI Agent Logo" width="120" />
+</p>
 
 #  MedWrite AI Agent
 
